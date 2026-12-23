@@ -374,7 +374,11 @@ footer {
     background-size: cover;
     text-align: center;
     background-color: #000000;
-
+.f_container {
+ div{
+     width:30%
+ }
+}
 
 
     h3 {
