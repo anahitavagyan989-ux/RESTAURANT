@@ -298,6 +298,7 @@ header {
     padding-bottom: 115px;
 
     .left {
+        width: 40%;
         column-gap: 30px;
         display: flex;
         justify-content: space-between;
@@ -317,7 +318,7 @@ header {
         }
 
         p {
-            height: 60px;
+            
             color: #4c4c4c;
             font-family: "Lato";
         }
@@ -407,7 +408,7 @@ footer {
 
 
 
-/* ////////@media */
+/* ////////@media //////////////////////////////////*/
 @media (max-width:1400px) {
     header {
         &>.f_container {
@@ -422,6 +423,18 @@ footer {
 
         h1 {
             width: 100%;
+        }
+    }
+
+    #resrvations {
+        .f_container {
+            flex-direction: column;
+            align-items: center;
+
+            .left,
+            .right {
+                width: 60%;
+            }
         }
     }
 }
@@ -460,6 +473,17 @@ footer {
 
             .cook {
                 margin-left: 40px;
+            }
+        }
+    }
+
+    footer {
+        .f_container {
+            justify-content: center;
+
+            div {
+                margin-top: 10px;
+
             }
         }
     }
@@ -516,6 +540,24 @@ footer {
             }
         }
     }
+
+    #resrvations {
+        .f_container {
+
+
+            .left,
+            .right {
+                width: 100%;
+            }
+        }
+
+        .left {
+            img {
+                width: 50%;
+            }
+        }
+    }
+
 }
 
 
@@ -537,7 +579,36 @@ footer {
             width: 100%;
         }
     }
+
+    #resrvations {
+        & .right {
+            h2 {
+                margin: 20px 0;
+                line-height: 40px;
+            }
+
+            p {
+                margin: 20px 0;
+            }
+
+            .input {
+                flex-direction: column;
+                align-items: center;
+            }
+
+        }
+    }
+
+    footer {
+        p {
+            width: 100%;
+        }
+    }
 }
+
+
+
+
 
 @media (max-width:540px) {
     #igredients {
