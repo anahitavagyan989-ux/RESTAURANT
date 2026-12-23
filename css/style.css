@@ -306,7 +306,7 @@ header {
 
     .right {
 
-        width: 49%;
+        width: 40%;
         line-height: 24px;
         text-align: center;
 
@@ -318,7 +318,7 @@ header {
         }
 
         p {
-            
+
             color: #4c4c4c;
             font-family: "Lato";
         }
@@ -375,6 +375,11 @@ footer {
     text-align: center;
     background-color: #000000;
 
+    .f_container {
+        div {
+            width: 30%
+        }
+    }
 
 
     h3 {
@@ -389,7 +394,7 @@ footer {
     p {
         margin: 0 auto;
         padding-top: 20px;
-        width: 370px;
+        
         line-height: 24px;
         color: #ffffff;
         font-family: "Open Sans";
@@ -479,10 +484,12 @@ footer {
 
     footer {
         .f_container {
-            justify-content: center;
+           flex-direction: column;
+           align-items: center;
 
             div {
                 margin-top: 10px;
+                width: 100%;
 
             }
         }
