@@ -318,7 +318,6 @@ header {
         }
 
         p {
-
             color: #4c4c4c;
             font-family: "Lato";
         }
@@ -373,16 +372,12 @@ footer {
     padding-top: 125px;
     background-size: cover;
     text-align: center;
- 
-
 
     .f_container {
         div {
             width: 30%
         }
     }
-
-
 
     h3 {
         height: 41px;
@@ -396,24 +391,11 @@ footer {
     p {
         margin: 0 auto;
         padding-top: 20px;
-        
         line-height: 24px;
         color: #ffffff;
         font-family: "Open Sans";
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* ////////@media //////////////////////////////////*/
 @media (max-width:1400px) {
@@ -486,8 +468,8 @@ footer {
 
     footer {
         .f_container {
-           flex-direction: column;
-           align-items: center;
+            flex-direction: column;
+            align-items: center;
 
             div {
                 margin-top: 10px;
