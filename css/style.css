@@ -374,20 +374,14 @@ footer {
     background-size: cover;
     text-align: center;
  
-<<<<<<< HEAD
+
 
     .f_container {
         div {
             width: 30%
         }
     }
-=======
-.f_container {
- div{
-     width:30%
- }
-}
->>>>>>> dc95ac2227fbf74301a2e91a56ff6942b672ac8f
+
 
 
     h3 {
